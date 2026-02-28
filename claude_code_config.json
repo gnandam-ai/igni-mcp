@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "ignition-mcp": {
+      "command": "uv",
+      "args": [
+        "run", 
+        "python", 
+        "-m", 
+        "ignition_mcp.main"
+      ],
+      "cwd": "C:/Users/giree/Downloads/ignition-mcp-main/ignition-mcp-main",
+      "env": {
+        "PYTHONPATH": "C:/Users/giree/Downloads/ignition-mcp-main/ignition-mcp-main/src"
+      }
+    }
+  }
+}
